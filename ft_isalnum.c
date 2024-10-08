@@ -1,6 +1,22 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_isalnum.c                                       :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2024/10/08 17:05:18 by doda-cun          #+#    #+#             */
+/*   Updated: 2024/10/08 17:48:50 by doda-cun         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
 
 
-int ft_isalnum (int i)
+
+int	ft_isalnum(int i)
 {
-	return (ft_isalpha(c) || ft_isdigit(c));
+	if (ft_isalpha(i) || ft_isdigit(i))
+	{
+		return (1);
+	}
+	return (0);
 }

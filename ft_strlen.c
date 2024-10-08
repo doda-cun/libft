@@ -1,12 +1,26 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_strlen.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2024/10/08 17:09:32 by doda-cun          #+#    #+#             */
+/*   Updated: 2024/10/08 19:44:04 by doda-cun         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
 
+#include <stddef.h>
 
-size_t ft_strlen(const char *s)
+size_t	ft_strlen(const char *s)
 
 {
-	size_t i;
+	size_t	i;
 
 	i = 0;
 	while (s[i] != '\0')
-	i++;
-	return i;
+	{
+		i++;
+	}
+	return (i);
 }
