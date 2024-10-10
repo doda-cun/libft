@@ -6,7 +6,7 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/08 17:09:49 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/10 16:42:28 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/10 17:56:52 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,5 +17,4 @@ int	ft_toupper(int c)
 		return (c - 32);
 	else
 		return (c);
-
 }

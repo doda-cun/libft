@@ -6,7 +6,7 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/08 19:55:49 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/10 16:43:13 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/10 18:11:30 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,6 @@ int ft_atoi(const char *str)
     i = 0;
     sign = 0;
     res = 0;
-    
     while ((str[i] == ' ') || (str[i] >= 9 && str[i] <= 13))
         i++;
     while ((str[i] == '+') || (str[i] == '-'))
@@ -46,3 +45,5 @@ int main()
     printf ("the atoi of %s is : %d",test,ft_atoi(test));
     return(0);
 }
+
+int ft_atoi(const char *str)

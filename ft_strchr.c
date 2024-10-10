@@ -6,15 +6,15 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/10 15:16:20 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/10 15:45:56 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/10 17:09:43 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 char *ft_strchr(const char *s, int c)
 {
     unsigned int i;
-    char cs;
-    
+    char cs; 
+
     cs = (char)c;
     i = 0;
     while (s[i])
