@@ -6,7 +6,7 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/08 19:55:49 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/09 16:33:21 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/10 13:36:27 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,15 +19,15 @@ int ft_atoi(const char *str)
     int res;
 
     i = 0;
-    sign = 1;
+    sign = 0;
     res = 0;
     
     while ((str[i] == ' ') || (str[i] >= 9 && str[i] <= 13))
         i++;
-    if ((str[i] == '+') || (str[i] == '-'))
+    while ((str[i] == '+') || (str[i] == '-'))
     {
         if (str[i] == '-')
-            sign = -sign;
+            sign++;
         i++;
     }
    while ((str[i] >= '0') && (str[i] <= '9'))
@@ -35,12 +35,14 @@ int ft_atoi(const char *str)
      res = res * 10 + str[i] - '0';
      i++;
    }
-   return (res * sign);
+   if (!(sign % 2))
+        return(res);
+   return (-res);
 }
 
 int main()
 {
-    char test[] = "     --+-176al3";
+    char test[] = "     --+-176-al3";
     printf ("the atoi of %s is : %d",test,ft_atoi(test));
     return(0);
 }

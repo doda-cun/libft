@@ -6,13 +6,28 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/09 15:08:24 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/09 16:06:42 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/10 14:27:15 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stddef.h>
 
-void *ft_memcpy(void *dest, const void *src, size_t n)
+void *ft_memcpy(void *dst, const void *src, size_t n)
 {
-    
+   unsigned char *tmp_dst;
+   unsigned char *tmp_src; 
+
+   tmp_dst = (unsigned char *) dst;
+   tmp_src = (unsigned char *) src;
+
+   if (dst == (void *)0 && src == (void *)0)
+    {   
+        return(dst);
+    }
+    while (n > 0)
+   {
+    *(tmp_dst++) = *(tmp_src++);
+        n--;
+   }
+    return(dst);
 }
