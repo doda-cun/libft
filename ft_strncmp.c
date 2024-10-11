@@ -6,10 +6,11 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/08 19:54:17 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/10 17:55:21 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/11 12:01:13 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
 #include <stddef.h>
 
 int	ft_strncmp(const char *s1, const char *s2, size_t n)

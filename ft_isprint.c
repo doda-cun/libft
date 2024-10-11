@@ -6,11 +6,11 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/08 17:09:28 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/09 16:07:09 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/11 12:00:03 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-
+#include "libft.h"
 
 int ft_isprint (int i)
 {

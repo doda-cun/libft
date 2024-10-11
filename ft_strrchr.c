@@ -6,10 +6,11 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/10 17:11:09 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/10 17:56:42 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/11 12:01:24 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
 
 char    *ft_strrchr(const char *s, int c)
 {

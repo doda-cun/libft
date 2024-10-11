@@ -6,10 +6,11 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/09 15:08:24 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/10 14:27:15 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/11 12:00:18 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
 #include <stddef.h>
 
 void *ft_memcpy(void *dst, const void *src, size_t n)

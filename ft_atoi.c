@@ -6,11 +6,12 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/08 19:55:49 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/10 18:11:30 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/11 11:59:34 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
+#include "libft.h"
+//#include <stdio.h>
 
 int ft_atoi(const char *str)
 {
@@ -39,11 +40,11 @@ int ft_atoi(const char *str)
    return (-res);
 }
 
-int main()
+/*/ int main()
 {
     char test[] = "     --+-176-al3";
     printf ("the atoi of %s is : %d",test,ft_atoi(test));
     return(0);
 }
 
-int ft_atoi(const char *str)
+int ft_atoi(const char *str)*/

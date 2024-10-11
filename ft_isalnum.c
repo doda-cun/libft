@@ -6,11 +6,11 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/08 17:05:18 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/09 16:06:57 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/11 11:59:47 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-
+#include "libft.h"
 
 int	ft_isalnum(int i)
 {

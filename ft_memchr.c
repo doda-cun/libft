@@ -6,10 +6,11 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/10 18:00:38 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/10 18:01:55 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/11 12:00:08 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
 #include <stddef.h>
 
 void	ft_memchr(const void *s, int c, size_t n)

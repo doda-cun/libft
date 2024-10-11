@@ -6,10 +6,11 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/08 17:16:56 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/09 16:07:18 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/11 12:00:32 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
 #include <stddef.h>
 //#include <stdio.h>
 
