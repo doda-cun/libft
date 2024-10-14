@@ -6,17 +6,17 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/08 17:09:28 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/11 12:00:03 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/14 17:07:52 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int ft_isprint (int i)
+int	ft_isprint(int i)
 {
-    if (i >= 32 && i <= 126 )
-    {
-        return (1);
-    }
-    return (0);
+	if (i >= 32 && i <= 126)
+	{
+		return (1);
+	}
+	return (0);
 }

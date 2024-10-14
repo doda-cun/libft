@@ -6,12 +6,11 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/08 17:09:32 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/11 12:01:09 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/14 18:48:45 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stddef.h>
 
 size_t	ft_strlen(const char *s)
 

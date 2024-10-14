@@ -6,7 +6,7 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/10 18:03:19 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/11 12:01:21 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/14 18:49:52 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,5 +14,5 @@
 
 char *ft_strstr(const char *haystack, const char *needle)
 {
-	
+
 }
