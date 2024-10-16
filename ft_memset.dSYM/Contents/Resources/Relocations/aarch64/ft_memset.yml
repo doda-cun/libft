@@ -1,8 +1,0 @@
----
-triple:          'arm64-apple-darwin'
-binary-path:     '/Users/Milla.Dacunha/Libft1/ft_memset'
-relocations:
-  - { offsetInCU: 0x26, offset: 0x26, size: 0x8, addend: 0x0, symName: _ft_memset, symObjAddr: 0x0, symBinAddr: 0x100003E70, symSize: 0x64 }
-  - { offsetInCU: 0x46, offset: 0x46, size: 0x8, addend: 0x0, symName: _ft_memset, symObjAddr: 0x0, symBinAddr: 0x100003E70, symSize: 0x64 }
-  - { offsetInCU: 0x98, offset: 0x98, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x64, symBinAddr: 0x100003ED4, symSize: 0x98 }
-...
