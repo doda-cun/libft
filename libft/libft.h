@@ -6,7 +6,7 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/11 11:50:21 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/15 18:22:01 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/16 15:09:32 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,5 +37,7 @@ void	ft_memchr(const void *s, int c, size_t n);
 int	ft_memcmp(const void *s1, const void *s2, size_t n);
 char *ft_strstr(const char *haystack, const char *needle);
 int ft_atoi(const char *str);
+void *calloc (size_t count, size_t size);
+char *ft_strdup(const char *s1);
 
 #endif

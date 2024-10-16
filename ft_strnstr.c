@@ -6,7 +6,7 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/10 18:03:19 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/16 14:31:46 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/16 15:28:18 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,16 +14,32 @@
 
 char *ft_strstr(const char *haystack, const char *needle, size_t len)
 {
+    
+    size_t i;
+    size_t  j;
+    
     if (!*needle)
     {
         return ((char *)haystack);  
     }
-    
-    int i;
-    size_t needle_len;
-    
-    i = 0;
-    needle_len = ft_strlen(needle);
-
-    if 
+    i   = 0;
+    while (haystack[i] && (size_t)i < len)
+    {
+        if(haystack[i] == needle[0])
+        {
+            j = 0;
+            while (haystack [ i + j ] == needle[j] && i + j < len)
+            {
+                if (needle[j + 1] == '\0')
+                {
+                    return ((char *) &haystack[i]);
+                }
+                j++;
+            }
+        }
+        i++;
+    }
+    return (0);
 }
+    
+
