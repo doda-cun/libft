@@ -6,13 +6,13 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/10 18:03:19 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/16 15:28:18 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/17 10:14:05 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char *ft_strstr(const char *haystack, const char *needle, size_t len)
+char *ft_strnstr(const char *haystack, const char *needle, size_t len)
 {
     
     size_t i;
