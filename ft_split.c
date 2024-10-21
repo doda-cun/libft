@@ -6,21 +6,32 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/18 10:10:18 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/20 17:31:28 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/21 12:04:51 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static unsigned	int	substring_count(char const *s, char delimiter);
+static unsigned	int	words_count(char const *s, char delimiter);
+static char			*word_malloc(const char *s, int start, int end);
+
 
 
 char	**ft_split(char const *s, char c)
 {
+	char	**result;
+	int		i;
+	int		j;
+	int		start;
+	int		words;
 
+	i = 0;
+	j = 0;
+	start = -1;
+	words = words_count (s, c)
 }
 
-static unsigned	int	substring_count(char const *s, char delimiter)
+static unsigned int words_count(char const *s, char delimiter)
 {
 	int	words;
 	int	in_word;
@@ -56,6 +67,8 @@ static char	*word_malloc(const char *s, int start, int end)
 	}
 	while (start < end)
 	{
-		
+		word[i++] = s[start++];
 	}
+	word[i] = '\0';
+	return (word);
 }
