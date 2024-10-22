@@ -6,7 +6,7 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/10 14:29:19 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/14 18:50:41 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/22 18:48:44 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,10 +30,12 @@ void	*ft_memmove(void *dest, const void *src, size_t len)
 		}
 	}
 	else
+	{
 		while (i < len)
 		{
 			d[i] = s[i];
 			i++;
 		}
+	}
 	return (dest);
 }

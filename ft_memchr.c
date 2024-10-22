@@ -6,7 +6,7 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/10 18:00:38 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/15 18:01:13 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/22 18:48:12 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@ void	*ft_memchr(const void *s, int c, size_t n)
 {
 	unsigned char	*str;
 	size_t			i;
-	unsigned 		char v;
+	unsigned char	v;
 
 	str = (unsigned char *)s;
 	v = (unsigned char)c;

@@ -6,7 +6,7 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/18 10:10:18 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/22 15:26:07 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/22 18:50:27 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,10 +28,14 @@ char	**ft_split(char const *s, char c)
 	i = 0;
 	j = 0;
 	start = -1;
-	words = words_count (s, c)
+	words = words_count (s, c);
+
+	// Hello World 123
+	// ' '
+	// [Hello World] 123
 }
 
-static unsigned int words_count(char const *s, char delimiter)
+static unsigned int	words_count(char const *s, char delimiter)
 {
 	int	words;
 	int	in_word;
