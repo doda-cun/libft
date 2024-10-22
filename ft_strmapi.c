@@ -6,13 +6,13 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/22 18:20:32 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/22 18:21:53 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/22 19:12:18 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char *ft_strmapi(char const *s, char (*f)(unsigned int, char))
+char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {
-	
+
 }

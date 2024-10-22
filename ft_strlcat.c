@@ -6,7 +6,7 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/08 18:57:40 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/14 18:48:38 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/22 19:00:35 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,6 @@ size_t	ft_strlcat(char *dest, char *src, size_t destsize)
 
 	src_len = ft_strlen(src);
 	dest_len = ft_strlen(dest);
-
 	if (dest_len >= destsize)
 	{
 		dest_len = destsize;

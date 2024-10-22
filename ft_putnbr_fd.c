@@ -6,7 +6,7 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/21 14:22:31 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/21 14:46:49 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/22 19:05:16 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,4 +37,3 @@ void	ft_putnbr_fd(int n, int fd)
 		write(fd, &digit, 1);
 	}
 }
-

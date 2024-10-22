@@ -6,7 +6,7 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/16 13:39:05 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/22 18:50:55 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/22 19:08:55 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,8 @@ char	*ft_strdup(const char *s1)
 	char			*str;
 
 	len = ft_strlen(s1);
-	if (!(str = (char *)malloc(sizeof(*str) * len + 1)))
+	str = (char *)malloc(sizeof(*str) * len + 1);
+	if (!(str))
 	{
 		return (NULL);
 	}

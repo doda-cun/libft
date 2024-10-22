@@ -6,7 +6,7 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/08 17:17:34 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/22 17:41:20 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/22 19:00:50 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,4 +29,3 @@ size_t	ft_strlcpy(char *dest, char *src, size_t n)
 	}
 	return (i);
 }
-
