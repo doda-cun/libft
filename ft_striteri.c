@@ -6,13 +6,24 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/22 18:26:42 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/22 18:30:09 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/23 12:17:59 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void ft_striteri(char *s, void (*f)(unsigned int, char*)
+void	ft_striteri(char *s, void (*f)(unsigned int, char*))
 {
-	
+	int	i;
+
+	if (!s || !f)
+	{
+		return (NULL);
+	}
+	i = 0;
+	while (s[i])
+	{
+		f(i, &s[i]);
+		i++;
+	}
 }
