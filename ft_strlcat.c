@@ -6,13 +6,13 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/08 18:57:40 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/22 19:00:35 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/23 17:49:40 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-size_t	ft_strlcat(char *dest, char *src, size_t destsize)
+size_t	ft_strlcat(char *dest, char const *src, size_t destsize)
 {
 	size_t	src_len;
 	size_t	dest_len;

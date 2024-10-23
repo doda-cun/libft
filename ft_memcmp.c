@@ -6,7 +6,7 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/11 11:57:45 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/22 19:11:57 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/23 18:59:43 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,6 +27,7 @@ int	ft_memcmp(const void *s1, const void *s2, size_t n)
 		{
 			return (str1[i] - str2[i]);
 		}
+		i++;
 	}
 	return (0);
 }

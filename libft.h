@@ -6,7 +6,7 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/11 11:50:21 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/22 19:18:18 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/23 17:50:33 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,8 +27,8 @@ void	*ft_memset(void *b, int c, size_t len);
 void	ft_bzero(void *s, size_t n);
 void	*ft_memcpy(void *dst, const void *src, size_t n);
 void	*ft_memmove(void *dest, const void *src, size_t len);
-size_t	ft_strlcpy(char *dest, char *src, size_t n);
-size_t	ft_strlcat(char *dest, char *src, size_t destsize);
+size_t	ft_strlcpy(char *dest, char const *src, size_t n);
+size_t	ft_strlcat(char *dest, char const *src, size_t destsize);
 int		ft_toupper(int c);
 int		ft_tolower(int c);
 char	*ft_strchr(const char *s, int c);

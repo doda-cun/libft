@@ -6,19 +6,19 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/18 10:10:18 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/23 15:37:25 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/23 17:35:20 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static unsigned	int	words_count(char const *s, char delimiter);
+static unsigned	int	word_count(char const *s, char delimiter);
 static char			*word_malloc(const char *s, int start, int end);
 
 char	**ft_split(char const *s, char c)
 {
 	char	**split;
-	int		i;
+	size_t	i;
 	int		j;
 	int		start;
 
@@ -75,7 +75,7 @@ static char	*word_malloc(const char *s, int start, int end)
 	char	*word;
 	int		i;
 
-	*word = (char *)malloc ((end - start + 1) * sizeof(char));
+	word = (char *)malloc ((end - start + 1) * sizeof(char));
 	i = 0;
 	if (!word)
 	{
@@ -88,3 +88,20 @@ static char	*word_malloc(const char *s, int start, int end)
 	word[i] = '\0';
 	return (word);
 }
+
+/*static void	free_split(char **split)
+{
+	int	i;
+
+	i = 0;
+	if (!split)
+	{
+		return ;
+	}
+	while (split[i])
+	{
+		free (split[i]);
+		i++;
+	}
+	free (split);
+} */

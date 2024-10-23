@@ -6,7 +6,7 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/22 18:26:42 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/23 12:17:59 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/23 17:35:49 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ void	ft_striteri(char *s, void (*f)(unsigned int, char*))
 
 	if (!s || !f)
 	{
-		return (NULL);
+		return ;
 	}
 	i = 0;
 	while (s[i])

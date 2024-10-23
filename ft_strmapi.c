@@ -6,7 +6,7 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/22 18:20:32 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/23 14:36:56 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/23 18:50:29 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,10 +29,10 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	i = 0;
 	while (s[i])
 	{
-		modified[i] = f(i, s[i]); // Apply function f to each character
+		modified[i] = f(i, s[i]);
 		i++;
 	}
-	modified[i] == '\0';
+	modified[i] = '\0';
 	return (modified);
 }
 

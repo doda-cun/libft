@@ -6,7 +6,7 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/17 11:52:01 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/18 10:13:11 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/23 17:49:36 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,7 +27,7 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	{
 		return (NULL);
 	}
-	strlcpy(new_str, s1, ft_strlen(s1) + 1);
-	strlcat(new_str, s2, len + 1);
+	ft_strlcpy(new_str, s1, ft_strlen(s1) + 1);
+	ft_strlcat(new_str, s2, len + 1);
 	return (new_str);
 }
