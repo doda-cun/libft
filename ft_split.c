@@ -6,7 +6,7 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/18 10:10:18 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/22 19:05:59 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/23 15:37:25 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,19 +17,37 @@ static char			*word_malloc(const char *s, int start, int end);
 
 char	**ft_split(char const *s, char c)
 {
-	char	**result;
+	char	**split;
 	int		i;
 	int		j;
 	int		start;
-	int		words;
 
+	split = malloc ((word_count(s, c) + 1) * sizeof(char *));
+	if (!s || !split)
+	{
+		return (NULL);
+	}
 	i = 0;
 	j = 0;
 	start = -1;
-	words = words_count (s, c);
+	while (i <= ft_strlen(s))
+	{
+		if (s[i] != c && start < 0)
+		{
+			start = i;
+		}
+		else if ((s[i] == c || i == ft_strlen(s)) && start >= 0)
+		{
+			split[j++] = word_malloc (s, start, i);
+			start = -1;
+		}
+		i++;
+	}
+	split[j] = 0;
+	return (split);
 }
 
-static unsigned int	words_count(char const *s, char delimiter)
+static unsigned int	word_count(char const *s, char delimiter)
 {
 	int	words;
 	int	in_word;
