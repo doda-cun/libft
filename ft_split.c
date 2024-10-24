@@ -6,7 +6,7 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/18 10:10:18 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/24 15:10:22 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/24 18:52:23 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ static void			*ft_free(char **str, int count);
 char	**ft_split(char const *s, char c)
 {
 	char	**split;
-	int		i;
+	size_t	i;
 	int		j;
 	int		start;
 
@@ -35,11 +35,10 @@ char	**ft_split(char const *s, char c)
 			start = i;
 		else if ((s[i] == c || i == ft_strlen(s)) && start >= 0)
 		{
-			split[j++] = word_malloc (s, start, i);
+			split[j] = word_malloc (s, start, i);
 			if (!split[j])
-			{
 				return (ft_free(split, j));
-			}
+			j++;
 			start = -1;
 		}
 		i++;
@@ -47,7 +46,6 @@ char	**ft_split(char const *s, char c)
 	split[j] = 0;
 	return (split);
 }
-
 
 static unsigned int	word_count(char const *s, char delimiter)
 {
