@@ -6,7 +6,7 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/18 14:45:05 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/23 14:27:57 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/24 16:01:03 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,25 +18,26 @@ char	*ft_itoa(int n)
 {
 	char			*str;
 	int				len;
-	int				i;
+	unsigned int	num;
 
+	if (n == INT_MIN)
+		return (ft_strdup("-2147483648"));
 	len = int_len(n);
-	i = 0;
 	str = (char *)malloc(sizeof(char) * (len + 1));
 	if (!str)
 		return (NULL);
-	str[0] = '\0';
+	str[len] = '\0';
 	if (n < 0)
 	{
-		n *= -1;
 		str[0] = '-';
-		i++;
+		num = -n;
 	}
-	while (len > i)
+	else
+		num = n;
+	while (--len >= (n < 0))
 	{
-		len --;
-		str[len] = (n % 10) + '0';
-		n /= 10;
+		str[len] = (num % 10) + '0';
+		num /= 10;
 	}
 	return (str);
 }
