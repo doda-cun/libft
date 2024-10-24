@@ -6,7 +6,7 @@
 /*   By: doda-cun <doda-cun@student.codam.nl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/18 10:10:18 by doda-cun          #+#    #+#             */
-/*   Updated: 2024/10/24 18:52:23 by doda-cun         ###   ########.fr       */
+/*   Updated: 2024/10/24 20:20:10 by doda-cun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,6 +15,7 @@
 static unsigned	int	word_count(char const *s, char delimiter);
 static char			*word_malloc(const char *s, int start, int end);
 static void			*ft_free(char **str, int count);
+static void			ft_variable_initializer(size_t *i, int *j, int *start);
 
 char	**ft_split(char const *s, char c)
 {
@@ -23,12 +24,10 @@ char	**ft_split(char const *s, char c)
 	int		j;
 	int		start;
 
+	ft_variable_initializer(&i, &j, &start);
 	split = malloc ((word_count(s, c) + 1) * sizeof(char *));
 	if (!s || !split)
 		return (NULL);
-	i = 0;
-	j = 0;
-	start = -1;
 	while (i <= ft_strlen(s))
 	{
 		if (s[i] != c && start < 0)
@@ -45,6 +44,13 @@ char	**ft_split(char const *s, char c)
 	}
 	split[j] = 0;
 	return (split);
+}
+
+static void	ft_variable_initializer(size_t *i, int *j, int *start)
+{
+	*i = 0;
+	*j = 0;
+	*start = -1;
 }
 
 static unsigned int	word_count(char const *s, char delimiter)
